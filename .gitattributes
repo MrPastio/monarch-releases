@@ -1,3 +1,4 @@
 channels/stable/manifest.json -text
 channels/stable/manifest.sig -text
-channels/stable/manifest.sig linguist-detectable=false
+*.sig linguist-detectable=false
+*.json linguist-detectable

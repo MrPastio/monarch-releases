@@ -2,7 +2,7 @@
 
 Windows installers and the signed update channel for Monarch, a free AI assistant that runs on your own computer.
 
-Development stopped in October 2026. The last version is [0.3.0.101](https://github.com/MrPastio/monarch-releases/releases/tag/v0.3.0.101). It still works, but gets no fixes.
+Development stopped in October 2026. The last version is [0.3.0.101](https://github.com/MrPastio/monarch-releases/releases/tag/v0.3.0.101). You can still download it, but it gets no fixes.
 
 *Установщики Monarch для Windows и подписанный канал обновлений. Разработка остановлена в октябре 2026 года, последняя версия 0.3.0.101.*
 
