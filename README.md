@@ -1,12 +1,24 @@
 # Monarch Releases
 
-This public repository is the distribution boundary for Monarch. It contains signed channel metadata, detached signatures, public release notes, and immutable GitHub Release assets. It does not contain Monarch source code, private collaboration history, local data, models, secrets, or signing keys.
+Windows installers and the signed update channel for Monarch, a free AI assistant that runs on your own computer.
 
-Canonical stable metadata:
+Development stopped in October 2026. The last version is [0.3.0.101](https://github.com/MrPastio/monarch-releases/releases/tag/v0.3.0.101). It still works, but gets no fixes.
 
-- `channels/stable/manifest.json`
-- `channels/stable/manifest.sig`
-- `contracts/channel-manifest.schema.json`
-- `contracts/keyring.schema.json`
+*Установщики Monarch для Windows и подписанный канал обновлений. Разработка остановлена в октябре 2026 года, последняя версия 0.3.0.101.*
 
-The channel files must only be advanced by the verified release or metadata-refresh workflows. Installers are downloaded directly from immutable GitHub Release assets.
+## Verify a download
+
+The installer has no Authenticode certificate, so Windows SmartScreen may warn you. Compare its hash with `asset.sha256` in [`channels/stable/manifest.json`](channels/stable/manifest.json):
+
+```powershell
+Get-FileHash .\Monarch-Setup-0.3.0.101.exe -Algorithm SHA256
+```
+
+The manifest itself is signed with Ed25519. The signature is in `channels/stable/manifest.sig`.
+
+## What is in this repository
+
+- `channels/stable/`: the current manifest and its signature. Release workflows update both files in one commit, so do not edit them by hand.
+- `contracts/`: JSON schemas for the manifest and the keyring.
+
+The source code of Monarch is not public.

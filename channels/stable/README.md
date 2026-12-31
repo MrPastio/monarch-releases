@@ -1,6 +1,3 @@
-# Stable channel bootstrap
+# Stable channel
 
-Never place an unsigned placeholder at the canonical manifest paths.
-
-Before the first stable installer is published, the canonical pair may contain a signed `available: false` bootstrap manifest. The verified release workflow replaces both files together in one fast-forward commit when a real update is ready.
-
+`manifest.json` describes the current release, `manifest.sig` is its Ed25519 signature. The release workflow replaces them together. Never put an unsigned manifest here: the updater checks the signature.
